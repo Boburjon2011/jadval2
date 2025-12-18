@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Marketing Campaigns</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.css">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f5f7fb;
+        }
+
+        .card {
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+
+        .campaign-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 18px;
+        }
+
+        .icon-twitter {
+            background: #1da1f2;
+        }
+
+        .icon-facebook {
+            background: #1877f2;
+        }
+
+        .icon-github {
+            background: #333;
+        }
+
+        .icon-youtube {
+            background: #ff0000;
+        }
+
+        .icon-google {
+            background: #fbbc05;
+            color: #000;
+        }
+
+        .sub-text {
+            font-size: 13px;
+            color: #6c757d;
+        }
+
+        .badge {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        .budget {
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card shadow-sm">
+            <div class="card-body">
+
+                <h5 class="mb-4 fw-bold">Marketing Campaigns</h5>
+
+                <div class="table-responsive">
+                    <table class="table align-middle">
+                        <thead class="text-muted">
+                            <tr>
+                                <th>Campaign</th>
+                                <th>Client</th>
+                                <th>Project</th>
+                                <th>Status</th>
+                                <th>Budget</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <div class="campaign-icon icon-twitter">
+                                            <i class="fa-brands fa-x-twitter"></i>
+                                        </div>
+                                        <div>
+                                            <div class="fw-semibold">Twitter</div>
+                                            <div class="sub-text">SMM</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Oliver</div>
+                                    <div class="sub-text">United States</div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Bootstrap</div>
+                                    <div class="sub-text">v5.3+</div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-danger">Pending</span>
+                                </td>
+                                <td class="budget">$495</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <div class="campaign-icon icon-facebook">
+                                            <i class="fa-brands fa-facebook-f"></i>
+                                        </div>
+                                        <div>
+                                            <div class="fw-semibold">Facebook</div>
+                                            <div class="sub-text">PPC</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Emma</div>
+                                    <div class="sub-text">United Kingdom</div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">WordPress</div>
+                                    <div class="sub-text">v6.3+</div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-success">Paid</span>
+                                </td>
+                                <td class="budget">$950</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <div class="campaign-icon icon-github">
+                                            <i class="fa-brands fa-github"></i>
+                                        </div>
+                                        <div>
+                                            <div class="fw-semibold">Github</div>
+                                            <div class="sub-text">PPC</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Isabella</div>
+                                    <div class="sub-text">Canada</div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">React</div>
+                                    <div class="sub-text">v18+</div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-info">Paused</span>
+                                </td>
+                                <td class="budget">$700</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <div class="campaign-icon icon-youtube">
+                                            <i class="fa-brands fa-youtube"></i>
+                                        </div>
+                                        <div>
+                                            <div class="fw-semibold">YouTube</div>
+                                            <div class="sub-text">SMM</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">William</div>
+                                    <div class="sub-text">UAE</div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Vue</div>
+                                    <div class="sub-text">v3+</div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-warning text-dark">Active</span>
+                                </td>
+                                <td class="budget">$875</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <div class="campaign-icon icon-google">
+                                            <i class="fa-brands fa-google"></i>
+                                        </div>
+                                        <div>
+                                            <div class="fw-semibold">Google</div>
+                                            <div class="sub-text">SEM</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Preston</div>
+                                    <div class="sub-text">Australia</div>
+                                </td>
+                                <td>
+                                    <div class="fw-semibold">Svelte</div>
+                                    <div class="sub-text">v4+</div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-primary">Closed</span>
+                                </td>
+                                <td class="budget">$1230</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
